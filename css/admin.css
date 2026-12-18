@@ -1,0 +1,483 @@
+
+/* =========================
+   ĐĂNG NHẬP ADMIN
+========================= */
+
+.admin-login {
+    margin: 0;
+    min-height: 100vh;
+    background: #F7F1E4;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h2 {
+    text-align: center;
+    color: #244D37;
+    font-weight: bold;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.login-box .form-label {
+    color: #244D37;
+    font-weight: 600;
+}
+
+.login-box .form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.btn-login {
+    width: 100%;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    background: #244D37;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #9B633B;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: #244D37;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    color: #9B633B;
+}
+
+#loginMessage {
+    color: #b42318;
+    font-size: 14px;
+}
+/* =========================
+   TRANG TỔNG QUAN ADMIN
+========================= */
+
+.admin-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #F7F1E4;
+}
+
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.admin-sidebar {
+    width: 250px;
+    background: #244D37;
+    color: white;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-brand {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.admin-brand h4 {
+    color: #D5A64A;
+    font-weight: bold;
+}
+
+.admin-brand p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 5px 0 0;
+}
+
+.admin-menu {
+    margin-top: 30px;
+}
+
+.admin-menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px 15px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.admin-menu a:hover,
+.admin-menu a.active {
+    background: #9B633B;
+}
+
+.admin-logout {
+    color: white;
+    text-decoration: none;
+    padding: 13px 15px;
+    margin-top: auto;
+    border-radius: 8px;
+}
+
+.admin-logout:hover {
+    background: #9B633B;
+    color: white;
+}
+
+/* Nội dung chính */
+.admin-main {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.admin-header h3 {
+    color: #244D37;
+    font-weight: bold;
+}
+
+.admin-header p {
+    color: #777;
+    margin: 5px 0 0;
+}
+
+.admin-user {
+    background: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    color: #244D37;
+}
+
+/* Thẻ thống kê */
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.stat-icon {
+    font-size: 35px;
+}
+
+.stat-card p {
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.stat-card h3 {
+    color: #244D37;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Chức năng quản lý */
+.admin-section h4 {
+    color: #244D37;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.admin-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #555;
+    transition: 0.3s;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.feature-card span {
+    font-size: 32px;
+}
+
+.feature-card h5 {
+    color: #244D37;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.feature-card p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.admin-footer {
+    text-align: center;
+    color: #888;
+    margin-top: 55px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .admin-stats,
+    .admin-feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+    }
+
+    .admin-menu {
+        margin-top: 15px;
+    }
+
+    .admin-main {
+        padding: 20px;
+    }
+
+    .admin-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+/* =========================
+   QUẢN LÝ MÓN ĂN ADMIN
+========================= */
+
+.dish-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dish-toolbar input {
+    max-width: 350px;
+    padding: 12px;
+}
+
+.btn-admin-add {
+    display: inline-block;
+    background: #244D37;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+.btn-admin-add:hover {
+    background: #9B633B;
+    color: white;
+}
+
+.admin-table-wrapper {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    overflow-x: auto;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.admin-table {
+    min-width: 650px;
+    vertical-align: middle;
+}
+
+.admin-table thead th {
+    background: #244D37;
+    color: white;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.admin-table tbody td {
+    padding: 12px;
+}
+
+.admin-dish-image {
+    width: 75px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.btn-admin-edit,
+.btn-admin-delete {
+    border: none;
+    border-radius: 5px;
+    padding: 7px 11px;
+    color: white;
+    margin: 2px;
+}
+
+.btn-admin-edit {
+    background: #9B633B;
+}
+
+.btn-admin-delete {
+    background: #b42318;
+}
+
+@media (max-width: 600px) {
+    .dish-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .dish-toolbar input {
+        max-width: 100%;
+    }
+}
+/* =========================
+   FORM THÊM / SỬA MÓN ĂN
+========================= */
+
+.admin-form-wrapper {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 850px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.admin-form-wrapper .form-label {
+    color: #244D37;
+    font-weight: 600;
+}
+
+.admin-form-wrapper .form-control {
+    padding: 11px;
+    border-radius: 7px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn-admin-save,
+.btn-admin-cancel {
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-admin-save {
+    background: #244D37;
+    color: white;
+}
+
+.btn-admin-save:hover {
+    background: #9B633B;
+}
+
+.btn-admin-cancel {
+    background: #e5e5e5;
+    color: #333;
+}
+
+.btn-admin-cancel:hover {
+    background: #ccc;
+}
+/* QUẢN LÝ ĐỊA PHƯƠNG */
+
+#locationForm {
+    max-width: 600px;
+}
+
+#locationMessage {
+    margin-top: 12px;
+    color: #244D37;
+}
+
+.btn-edit,
+.btn-delete {
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    margin-right: 6px;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background-color: #D5A64A;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: #fff;
+}
+/* QUẢN LÝ DANH MỤC */
+
+#categoryForm {
+    max-width: 600px;
+}
+
+#categoryMessage {
+    margin-top: 12px;
+    color: #244D37;
+}

@@ -1,0 +1,139 @@
+
+/* ==============================
+   TRANG CHI TIẾT MÓN ĂN
+================================ */
+
+body {
+    background: #F7F1E4;
+    color: #244D37;
+}
+
+/* BANNER */
+.detail-banner {
+    background: linear-gradient(90deg, #244D37, #386348);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.detail-banner h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.detail-banner p {
+    margin: 10px 0 0;
+}
+
+/* KHU VỰC CHI TIẾT */
+.detail-section {
+    padding: 45px 0 70px;
+}
+
+/* NÚT QUAY LẠI */
+.back-btn {
+    display: inline-block;
+    color: #244D37;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.back-btn:hover {
+    color: #9B633B;
+}
+
+/* HÌNH ẢNH */
+.detail-image {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.detail-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+/* THÔNG TIN MÓN ĂN */
+.detail-info {
+    padding: 20px 10px;
+}
+
+.food-label {
+    display: inline-block;
+    background: #D5A64A;
+    color: #244D37;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.detail-info h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+.food-location {
+    color: #9B633B;
+    font-weight: bold;
+}
+
+/* NỘI DUNG */
+.detail-content {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.detail-content h3 {
+    color: #244D37;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #D5A64A;
+}
+
+.detail-content li,
+.detail-content p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* CHÂN TRANG */
+.detail-footer {
+    background: #244D37;
+    color: white;
+    text-align: center;
+    padding: 22px 10px;
+}
+
+.detail-footer p {
+    margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+    .detail-banner h1 {
+        font-size: 27px;
+    }
+
+    .detail-info h2 {
+        font-size: 25px;
+    }
+
+    .detail-image img {
+        height: 260px;
+    }
+
+    .detail-content {
+        padding: 20px;
+    }
+}

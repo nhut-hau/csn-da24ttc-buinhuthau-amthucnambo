@@ -1,0 +1,382 @@
+/*
+1. CAU HINH CHUNG
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F7F1E4;
+    color: #333333;
+    line-height: 1.6;
+}
+
+:root {
+    --green: #244D37;
+    --cream: #F7F1E4;
+    --brown: #9B633B;
+    --gold: #D5A64A;
+}
+
+.section-padding {
+    padding: 45px 0;
+}
+
+/*
+2. THANH DIEU HUONG
+*/
+
+.navbar {
+    background-color: var(--green);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: var(--gold) !important;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 15px;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--gold) !important;
+}
+
+/*
+3. BANNER
+*/
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 570px;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(
+        90deg,
+        rgba(15, 45, 27, 0.92) 0%,
+        rgba(15, 45, 27, 0.72) 40%,
+        rgba(15, 45, 27, 0.05) 100%
+    );
+    color: white;
+}
+
+.hero-content {
+    max-width: 680px;
+    padding: 40px 0;
+}
+
+.hero-subtitle {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 60px;
+    font-weight: bold;
+    margin: 15px 0 20px;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.btn-main {
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--green);
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background-color: var(--brown);
+    color: white;
+}
+
+/*
+4. GIOI THIEU
+*/
+
+.section-subtitle {
+    color: var(--brown);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.intro h2,
+.section-heading h2 {
+    color: var(--green);
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #666666;
+    font-size: 17px;
+}
+
+/*
+5. MON AN NOI BAT
+*/
+
+.featured {
+    background-color: #EFE6D5;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.food-card {
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.13);
+}
+
+.food-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 22px;
+}
+
+.food-info h3 {
+    color: var(--green);
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.food-info p {
+    color: #666666;
+    font-size: 15px;
+    min-height: 72px;
+}
+
+.food-link {
+    color: var(--brown);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.food-link:hover {
+    color: var(--green);
+}
+
+/*
+6. FOOTER
+*/
+
+.footer {
+    background-color: var(--green);
+    color: white;
+    padding: 45px 0 25px;
+}
+
+.footer h3 {
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.copyright {
+    color: #D8D8D8;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+/*
+7. RESPONSIVE
+*/
+
+@media (max-width: 768px) {
+    .hero {
+        height: 420px;
+    }
+
+    .hero-overlay {
+        background: rgba(15, 45, 27, 0.65);
+    }
+
+    .hero-content {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-content > p:not(.hero-subtitle) {
+        font-size: 15px;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+    }
+}
+
+/* =================================
+   8. HIEU UNG CHUYEN DONG
+================================= */
+
+
+/* HIEU UNG CHU BANNER */
+
+.hero-subtitle {
+    animation: textAppear 0.8s ease both;
+}
+
+.hero h1 {
+    animation: textAppear 1s ease 0.2s both;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    animation: textAppear 1s ease 0.4s both;
+}
+
+.hero-content .btn-main {
+    animation: textAppear 1s ease 0.6s both;
+}
+
+@keyframes textAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hieu ung truot len */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Anh mon an phong to khi di chuot */
+.food-card img {
+    transition: transform 0.5s ease;
+}
+
+.food-card:hover img {
+    transform: scale(1.06);
+}
+
+/* The mon an chuyen dong nhe */
+.food-card {
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+/* Menu co gach chan */
+.navbar-nav .nav-link {
+    position: relative;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 3px;
+    left: 50%;
+    background-color: var(--gold);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 75%;
+}
+
+/* Noi dung xuat hien khi cuon trang */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Ho tro nguoi khong muon hieu ung chuyen dong */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

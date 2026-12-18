@@ -1,0 +1,89 @@
+
+/* ========================================
+   TRANG GIỚI THIỆU
+======================================== */
+
+/* BANNER */
+.about-banner {
+    background-color: #244D37;
+    color: white;
+    padding: 65px 0;
+    text-align: center;
+}
+
+.about-banner h1 {
+    color: #D5A64A;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.about-banner p {
+    margin-bottom: 12px;
+}
+
+.about-banner .about-subtitle {
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+/* NỘI DUNG GIỚI THIỆU */
+.about-content {
+    padding: 65px 0;
+}
+
+.about-content h2 {
+    color: #244D37;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* CÁC KHUNG GIÁ TRỊ */
+.about-box {
+    background-color: #EFE6D5;
+    padding: 30px;
+    border-radius: 10px;
+    height: 100%;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-box h3 {
+    color: #244D37;
+    font-weight: bold;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .about-banner {
+        padding: 45px 15px;
+    }
+
+    .about-banner h1 {
+        font-size: 32px;
+    }
+
+    .about-content {
+        padding: 45px 0;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+
+    .about-box {
+        padding: 25px;
+    }
+}

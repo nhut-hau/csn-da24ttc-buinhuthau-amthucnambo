@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý địa phương - Hương Vị Nam Bộ</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body>
+
+<div class="admin-page">
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar">
+            <h4>HƯƠNG VỊ NAM BỘ</h4>
+            <p>Trang quản trị</p>
+
+            <nav class="admin-menu">
+                <a href="index.html">Tổng quan</a>
+                <a href="mon-an.html">Quản lý món ăn</a>
+                <a href="dia-phuong.html" class="active">Quản lý địa phương</a>
+                <a href="danh-muc.html">Quản lý danh mục</a>
+            </nav>
+
+            <button id="logoutBtn" class="admin-logout">
+                Đăng xuất
+            </button>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="admin-main">
+
+            <div class="admin-header">
+                <div>
+                    <h2>Quản lý địa phương</h2>
+                    <p>Thêm, chỉnh sửa và xóa địa phương</p>
+                </div>
+            </div>
+
+            <!-- FORM THÊM ĐỊA PHƯƠNG -->
+            <div class="admin-form-wrapper">
+                <h4>Thêm địa phương</h4>
+
+                <form id="locationForm">
+                    <div class="mb-3">
+                        <label for="locationName" class="form-label">
+                            Tên địa phương
+                        </label>
+
+                        <input
+                            type="text"
+                            id="locationName"
+                            class="form-control"
+                            placeholder="Nhập tên địa phương"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="btn-admin-save">
+                        Thêm địa phương
+                    </button>
+
+                    <p id="locationMessage"></p>
+                </form>
+            </div>
+
+            <!-- DANH SÁCH ĐỊA PHƯƠNG -->
+            <div class="mt-4">
+                <h4>Danh sách địa phương</h4>
+
+                <div class="admin-table-wrapper">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>STT</th>
+                                <th>Tên địa phương</th>
+                                <th>Số món ăn</th>
+                                <th>Thao tác</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="locationTableBody">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<script src="../../js/admin.js"></script>
+<script src="../../js/admin-dia-phuong.js"></script>
+
+</body>
+</html>

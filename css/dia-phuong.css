@@ -1,0 +1,69 @@
+.local-banner {
+            background-color: #244D37;
+            color: white;
+            text-align: center;
+            padding: 65px 0;
+        }
+
+        .local-banner h1 {
+            color: #D5A64A;
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        .local-content {
+            padding: 65px 0;
+        }
+
+        .local-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .local-heading h2 {
+            color: #244D37;
+            font-weight: bold;
+        }
+
+        .local-card {
+            height: 100%;
+            padding: 28px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-bottom: 4px solid #D5A64A;
+            transition: 0.3s;
+        }
+
+        .local-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .local-card h3 {
+            color: #244D37;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .local-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .local-card a {
+            color: #9B633B;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .local-card a:hover {
+            color: #244D37;
+        }
+
+        .local-number {
+            color: #D5A64A;
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }

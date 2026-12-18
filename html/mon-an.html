@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Món ăn - Hương Vị Nam Bộ</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/mon-an.css">
+
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark site-navbar">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="../index.html">HƯƠNG VỊ NAM BỘ</a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Trang chủ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="mon-an.html">Món ăn</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="dia-phuong.html">Địa phương</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="gioi-thieu.html">Giới thiệu</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- BANNER -->
+<section class="food-banner">
+    <div class="container">
+        <h1>ẨM THỰC NAM BỘ</h1>
+        <p>Khám phá hương vị đặc sắc của miền đất phương Nam</p>
+    </div>
+</section>
+
+<!-- DANH SÁCH MÓN ĂN -->
+<section class="food-section">
+    <div class="container">
+
+        <div class="text-center">
+            <h2 class="fw-bold">Khám phá các món ăn</h2>
+            <p>Những món ngon mang đậm nét văn hóa ẩm thực Nam Bộ</p>
+
+            <input type="text" id="searchInput" class="form-control"
+                   placeholder="Tìm kiếm món ăn...">
+
+            <div class="mt-3" id="categoryFilters">
+                <button class="filter-btn active" data-category="all">
+                    Tất cả
+                </button>
+            </div>
+        </div>
+
+        <!-- MÓN CHÍNH -->
+        <h3 class="section-heading">Món chính và món nước</h3>
+
+        <div class="row g-4" id="foodList">
+
+            <!-- 1 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/goi-buoi-tan-trieu.jpg" alt="Gỏi bưởi Tân Triều" loading="lazy">
+                    <div class="food-info">
+                        <h3>Gỏi bưởi Tân Triều</h3>
+                        <div class="food-location">Đồng Nai</div>
+                        <p>Món gỏi thanh mát với tép, thịt và tép bưởi, nổi bật vị chua ngọt.</p>
+                        <a href="chi-tiet.html?mon=goi-buoi-tan-trieu" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/banh-canh-trang-bang.jpg" alt="Bánh canh Trảng Bàng" loading="lazy">
+                    <div class="food-info">
+                        <h3>Bánh canh Trảng Bàng</h3>
+                        <div class="food-location">Tây Ninh</div>
+                        <p>Món bánh canh với sợi bánh mềm, nước dùng trong và thịt heo ăn kèm rau.</p>
+                        <a href="chi-tiet.html?mon=banh-canh-trang-bang" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/bo-to-tay-ninh.jpg" alt="Bò tơ Tây Ninh" loading="lazy">
+                    <div class="food-info">
+                        <h3>Bò tơ Tây Ninh cuốn rau rừng</h3>
+                        <div class="food-location">Tây Ninh</div>
+                        <p>Thịt bò tơ mềm ngọt, cuốn cùng bánh tráng và các loại rau rừng.</p>
+                        <a href="chi-tiet.html?mon=bo-to-tay-ninh" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/tung-lo-mo.jpg" alt="Tung lò mò" loading="lazy">
+                    <div class="food-info">
+                        <h3>Tung lò mò An Giang</h3>
+                        <div class="food-location">An Giang</div>
+                        <p>Món lạp xưởng bò của người Chăm, thường nướng hoặc chiên, có vị chua nhẹ.</p>
+                        <a href="chi-tiet.html?mon=tung-lo-mo" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/goi-sau-dau.jpg" alt="Gỏi sầu đâu" loading="lazy">
+                    <div class="food-info">
+                        <h3>Gỏi sầu đâu</h3>
+                        <div class="food-location">An Giang</div>
+                        <p>Món gỏi đặc trưng kết hợp lá sầu đâu, khô cá hoặc tôm thịt và nước trộn chua ngọt.</p>
+                        <a href="chi-tiet.html?mon=goi-sau-dau" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/cua-nam-can.jpg" alt="Cua Năm Căn hấp" loading="lazy">
+                    <div class="food-info">
+                        <h3>Cua Năm Căn hấp</h3>
+                        <div class="food-location">Cà Mau</div>
+                        <p>Cua biển Năm Căn hấp chín, giữ vị ngọt tự nhiên của thịt cua.</p>
+                        <a href="chi-tiet.html?mon=cua-nam-can-hap" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/bun-nuoc-leo.jpg" alt="Bún nước lèo Trà Vinh" loading="lazy">
+                    <div class="food-info">
+                        <h3>Bún nước lèo Trà Vinh</h3>
+                        <div class="food-location">Trà Vinh</div>
+                        <p>Món bún có nước dùng đặc trưng từ mắm, ăn kèm cá, tôm và rau sống.</p>
+                        <a href="chi-tiet.html?mon=bun-nuoc-leo" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/bun-ca-chau-doc.jpg" alt="Bún cá Châu Đốc" loading="lazy">
+                    <div class="food-info">
+                        <h3>Bún cá Châu Đốc</h3>
+                        <div class="food-location">An Giang</div>
+                        <p>Bún cá với nước dùng vàng óng, cá lóc và rau ăn kèm.</p>
+                        <a href="chi-tiet.html?mon=bun-ca-chau-doc" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/lau-mam.jpg" alt="Lẩu mắm" loading="lazy">
+                    <div class="food-info">
+                        <h3>Lẩu mắm</h3>
+                        <div class="food-location">Cà Mau</div>
+                        <p>Nồi lẩu đậm đà với nước dùng từ mắm, nhiều loại cá, tôm và rau đồng.</p>
+                        <a href="chi-tiet.html?mon=lau-mam" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/lau-ca-linh.jpg" alt="Lẩu cá linh bông điên điển" loading="lazy">
+                    <div class="food-info">
+                        <h3>Lẩu cá linh bông điên điển</h3>
+                        <div class="food-location">Đồng Tháp</div>
+                        <p>Món lẩu mùa nước nổi kết hợp cá linh và hoa điên điển.</p>
+                        <a href="chi-tiet.html?mon=lau-ca-linh" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/lau-vit-nau-chao.jpg" alt="Lẩu vịt nấu chao" loading="lazy">
+                    <div class="food-info">
+                        <h3>Lẩu vịt nấu chao</h3>
+                        <div class="food-location">Cần Thơ</div>
+                        <p>Món lẩu có vị béo thơm từ chao, thịt vịt và khoai môn.</p>
+                        <a href="chi-tiet.html?mon=lau-vit-nau-chao" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/ca-kho-to.jpg" alt="Cá kho tộ" loading="lazy">
+                    <div class="food-info">
+                        <h3>Cá kho tộ</h3>
+                        <div class="food-location">Nam Bộ</div>
+                        <p>Cá kho trong tộ đất với nước màu, tiêu và gia vị, thường ăn cùng cơm trắng.</p>
+                        <a href="chi-tiet.html?mon=ca-kho-to" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 13 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/ca-loc-nuong-trui.jpg" alt="Cá lóc nướng trui" loading="lazy">
+                    <div class="food-info">
+                        <h3>Cá lóc nướng trui</h3>
+                        <div class="food-location">Đồng Tháp</div>
+                        <p>Cá lóc nướng nguyên con, ăn kèm rau sống, bánh tráng và nước chấm.</p>
+                        <a href="chi-tiet.html?mon=ca-loc-nuong-trui" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 14 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/ca-tai-tuong-chien-xu.jpg" alt="Cá tai tượng chiên xù" loading="lazy">
+                    <div class="food-info">
+                        <h3>Cá tai tượng chiên xù</h3>
+                        <div class="food-location">Đồng Nai</div>
+                        <p>Cá tai tượng chiên giòn nguyên con, thường cuốn bánh tráng cùng rau sống.</p>
+                        <a href="chi-tiet.html?mon=ca-tai-tuong-chien-xu" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 15 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/canh-chua-ca.jpg" alt="Canh chua cá" loading="lazy">
+                    <div class="food-info">
+                        <h3>Canh chua cá</h3>
+                        <div class="food-location">Nam Bộ</div>
+                        <p>Món canh có vị chua dịu, kết hợp cá với thơm, cà chua, bạc hà và rau thơm.</p>
+                        <a href="chi-tiet.html?mon=canh-chua-ca" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 16. Thịt kho nước dừa -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/thit-kho-nuoc-dua.jpg"
+                        alt="Thịt kho nước dừa" loading="lazy">
+
+                    <div class="food-info">
+                        <h3>Thịt kho nước dừa</h3>
+                        <div class="food-location">Nam Bộ</div>
+                        <p>Thịt heo kho cùng nước dừa tươi và trứng, có vị béo thơm, đậm đà.</p>
+                        <a href="chi-tiet.html?mon=thit-kho-nuoc-dua"
+                        class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 17 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/com-tam.jpg" alt="Cơm tấm" loading="lazy">
+                    <div class="food-info">
+                        <h3>Cơm tấm sườn bì chả</h3>
+                        <div class="food-location">TP. Hồ Chí Minh</div>
+                        <p>Cơm tấm ăn cùng sườn nướng, bì, chả trứng, đồ chua và nước mắm.</p>
+                        <a href="chi-tiet.html?mon=com-tam" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 18 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/nem-nuong-cai-rang.jpg" alt="Nem nướng Cái Răng" loading="lazy">
+                    <div class="food-info">
+                        <h3>Nem nướng Cái Răng</h3>
+                        <div class="food-location">Cần Thơ</div>
+                        <p>Nem nướng thơm, ăn kèm bánh tráng, rau sống và nước chấm.</p>
+                        <a href="chi-tiet.html?mon=nem-nuong-cai-rang" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 19 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/ga-hap-ruou-buoi.jpg" alt="Gà hấp rượu bưởi" loading="lazy">
+                    <div class="food-info">
+                        <h3>Gà hấp rượu bưởi</h3>
+                        <div class="food-location">Đồng Nai</div>
+                        <p>Gà hấp cùng rượu và hương bưởi, thịt mềm thơm, thường dùng trong bữa tiệc.</p>
+                        <a href="chi-tiet.html?mon=ga-hap-ruou-buoi" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 20 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/goi-cu-hu-dua.jpg" alt="Gỏi củ hủ dừa Bến Tre">
+
+                    <div class="food-info">
+                        <h3>Gỏi củ hủ dừa Bến Tre</h3>
+                        <div class="food-location">Bến Tre</div>
+                        <p>Món gỏi thanh mát kết hợp củ hủ dừa giòn ngọt cùng tôm, thịt và rau thơm.</p>
+
+                        <a href="chi-tiet.html?mon=goi-cu-hu-dua" class="btn btn-detail">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 21 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/tom-cang-nuong.jpg" alt="Tôm càng nướng" loading="lazy">
+                    <div class="food-info">
+                        <h3>Tôm càng nướng</h3>
+                        <div class="food-location">Nam Bộ</div>
+                        <p>Tôm càng nước ngọt nướng chín, thịt chắc và ngọt tự nhiên.</p>
+                        <a href="chi-tiet.html?mon=tom-cang-nuong" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 22 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/ca-lang-nau-mang.jpg" alt="Cá lăng nấu măng" loading="lazy">
+                    <div class="food-info">
+                        <h3>Cá lăng nấu măng</h3>
+                        <div class="food-location">Đồng Nai</div>
+                        <p>Cá lăng nấu cùng măng tạo nên món canh có vị ngọt thanh.</p>
+                        <a href="chi-tiet.html?mon=ca-lang-nau-mang" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 23 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/oc-nui-ba-den.jpg" alt="Ốc núi Bà Đen" loading="lazy">
+                    <div class="food-info">
+                        <h3>Ốc núi Bà Đen hấp sả</h3>
+                        <div class="food-location">Tây Ninh</div>
+                        <p>Ốc núi hấp sả, thường chấm muối tiêu chanh hoặc nước mắm gừng.</p>
+                        <a href="chi-tiet.html?mon=oc-nui-ba-den" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 24 -->
+            <div class="col-md-6 col-lg-4 food-item" data-category="mon-chinh">
+                <div class="food-card">
+                    <img src="../assets/images/mon-an/banh-tam-cay-ca-mau.jpg" alt="Bánh tầm cay Cà Mau" loading="lazy">
+                    <div class="food-info">
+                        <h3>Bánh tầm cay Cà Mau</h3>
+                        <div class="food-location">Cà Mau</div>
+                        <p>Bánh tầm ăn cùng nước sốt cà ri cay thơm và các nguyên liệu ăn kèm.</p>
+                        <a href="chi-tiet.html?mon=banh-tam-cay-ca-mau" class="detail-btn">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>                    <!-- 25. Bánh xèo miền Tây -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-xeo.jpg" alt="Bánh xèo miền Tây" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh xèo miền Tây</h3>
+                                <div class="food-location">Miền Tây</div>
+                                <p>Bánh vàng giòn, nhân tôm thịt và giá đỗ, ăn cùng rau sống.</p>
+                                <a href="chi-tiet.html?mon=banh-xeo" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 26. Bánh cống Sóc Trăng -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-cong.jpg" alt="Bánh cống Sóc Trăng" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh cống Sóc Trăng</h3>
+                                <div class="food-location">Sóc Trăng</div>
+                                <p>Bánh chiên giòn với nhân đậu xanh, thịt và tôm.</p>
+                                <a href="chi-tiet.html?mon=banh-cong" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 27. Bánh khọt -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-khot.jpg" alt="Bánh khọt" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh khọt</h3>
+                                <div class="food-location">Bà Rịa - Vũng Tàu</div>
+                                <p>Bánh nhỏ đổ khuôn, viền giòn, thường có nhân tôm và hành lá.</p>
+                                <a href="chi-tiet.html?mon=banh-khot" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 28. Bánh tằm bì -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-tam-bi.jpg" alt="Bánh tằm bì" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh tằm bì</h3>
+                                <div class="food-location">Vĩnh Long</div>
+                                <p>Bánh tằm ăn cùng bì, rau và nước cốt dừa béo thơm.</p>
+                                <a href="chi-tiet.html?mon=banh-tam-bi" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 29. Bánh giá Gò Công -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-it-tran.jpg" alt="Bánh ít trần nhân tôm thịt" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh ít trần nhân tôm </h3>
+                                <div class="food-location">Nam Bộ </div>
+                                <p>Bánh ít trần nhân tôm thịt là món bánh có lớp vỏ nếp dẻo mềm, nhân tôm thịt, ăn cùng nước chấm.</p>
+                                <a href="chi-tiet.html?mon=banh-it-tran" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 30. Bánh hỏi heo quay -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-hoi-heo-quay.jpg" alt="Bánh hỏi heo quay" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh hỏi heo quay</h3>
+                                <div class="food-location">Nam Bộ</div>
+                                <p>Bánh hỏi mềm mịn dùng cùng thịt heo quay và rau sống.</p>
+                                <a href="chi-tiet.html?mon=banh-hoi-heo-quay" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 31. Bánh tét lá cẩm -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-tet-la-cam.jpg" alt="Bánh tét lá cẩm" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh tét lá cẩm</h3>
+                                <div class="food-location">Cần Thơ</div>
+                                <p>Bánh tét có màu tím từ lá cẩm, nhân đậu và thịt.</p>
+                                <a href="chi-tiet.html?mon=banh-tet-la-cam" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 32. Bánh pía Sóc Trăng -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-pia.jpg" alt="Bánh pía Sóc Trăng" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh pía Sóc Trăng</h3>
+                                <div class="food-location">Sóc Trăng</div>
+                                <p>Bánh nhiều lớp với nhân đậu xanh và sầu riêng đặc trưng.</p>
+                                <a href="chi-tiet.html?mon=banh-pia" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 33. Bánh tráng phơi sương cuốn thịt -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-trang-phoi-suong.jpg" alt="Bánh tráng phơi sương cuốn thịt" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh tráng phơi sương cuốn thịt</h3>
+                                <div class="food-location">Tây Ninh</div>
+                                <p>Bánh tráng mềm dẻo cuốn thịt luộc, rau rừng và chấm nước mắm.</p>
+                                <a href="chi-tiet.html?mon=banh-trang-phoi-suong" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 34. Bánh tráng me -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-trang-me.jpg" alt="Bánh tráng me" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh tráng me</h3>
+                                <div class="food-location">Tây Ninh</div>
+                                <p>Bánh tráng ăn cùng nước sốt me chua ngọt và đậu phộng.</p>
+                                <a href="chi-tiet.html?mon=banh-trang-me" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 35. Nem bưởi Tây Ninh -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/nem-buoi-tay-ninh.jpg" alt="Nem bưởi Tây Ninh" loading="lazy">
+                            <div class="food-info">
+                                <h3>Nem bưởi Tây Ninh</h3>
+                                <div class="food-location">Tây Ninh</div>
+                                <p>Món nem chay có vị chua nhẹ, làm từ vỏ bưởi cùng gia vị và thính.</p>
+                                <a href="chi-tiet.html?mon=nem-buoi-tay-ninh" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 36. Nem Lai Vung -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/nem-lai-vung.jpg" alt="Nem Lai Vung" loading="lazy">
+                            <div class="food-info">
+                                <h3>Nem Lai Vung</h3>
+                                <div class="food-location">Đồng Tháp</div>
+                                <p>Nem có vị chua ngọt hài hòa, thường được gói nhỏ trong lá chuối.</p>
+                                <a href="chi-tiet.html?mon=nem-lai-vung" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 37. Bánh ống Sóc Trăng -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-ong-soc-trang.jpg" alt="Bánh ống Sóc Trăng" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh ống Sóc Trăng</h3>
+                                <div class="food-location">Sóc Trăng</div>
+                                <p>Bánh ống Sóc Trăng là món bánh dân dã mang nét ẩm thực Khmer Nam Bộ, được làm từ bột gạo, có vị ngọt nhẹ, thơm mùi lá dứa và thường ăn kèm dừa nạo.</p>
+                                <a href="chi-tiet.html?mon=banh-ong-soc-trang" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 38. Bánh lá dừa -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-la-dua.jpg" alt="Bánh lá dừa" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh lá dừa</h3>
+                                <div class="food-location">Vĩnh </div>
+                                <p>Bánh lá dừa là món bánh dân dã miền Tây, được làm từ nếp, dừa và các nguyên liệu tạo vị ngọt béo. Bánh được gói trong lá dừa, có thể kết hợp nhân chuối hoặc đậu.</p>
+                                <a href="chi-tiet.html?mon=banh-la-dua" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 39. Bánh canh Bến Có -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-canh-ben-co.jpg" alt="Bánh canh Bến Có" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh canh Bến Có</h3>
+                                <div class="food-location">Vĩnh Long</div>
+                                <p>Món bánh canh nổi tiếng với sợi bánh dai, nước dùng và thịt heo.</p>
+                                <a href="chi-tiet.html?mon=banh-canh-ben-co" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 40. Bánh mì Sài Gòn -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="banh">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-mi-sai-gon.jpg" alt="Bánh mì Sài Gòn" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh mì Sài Gòn</h3>
+                                <div class="food-location">TP. Hồ Chí Minh</div>
+                                <p>Ổ bánh mì giòn kẹp thịt, chả, đồ chua, rau thơm và nước sốt.</p>
+                                <a href="chi-tiet.html?mon=banh-mi-sai-gon" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- DANH SÁCH MÓN NGỌT -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Món ngọt Nam Bộ</h2>
+                    <p>Những món chè và bánh ngọt mang hương vị dân dã phương Nam</p>
+                </div>
+
+                <div class="row g-4" id="sweetFoodList">
+
+                    <!-- 41. Chè bà ba -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="mon-ngot">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/che-ba-ba.jpg" alt="Chè bà ba" loading="lazy">
+                            <div class="food-info">
+                                <h3>Chè bà ba</h3>
+                                <div class="food-location">Nam Bộ</div>
+                                <p>Món chè ngọt béo với khoai, đậu và nước cốt dừa.</p>
+                                <a href="chi-tiet.html?mon=che-ba-ba" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 42. Chè bánh lọt -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="mon-ngot">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/che-khoai-mon.jpg" alt="Chè khoai môn" loading="lazy">
+                            <div class="food-info">
+                                <h3>Chè khoai môn</h3>
+                                <div class="food-location">Cần Thơ</div>
+                                <p>Chè khoai môn là món chè ngọt béo, kết hợp khoai môn bùi mềm với nếp dẻo và nước cốt dừa thơm ngon, tạo nên hương vị hấp dẫn.</p>
+                                <a href="chi-tiet.html?mon=che-khoai-mon" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 43. Chuối nếp nướng -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="mon-ngot">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/chuoi-nep-nuong.jpg" alt="Chuối nếp nướng" loading="lazy">
+                            <div class="food-info">
+                                <h3>Chuối nếp nướng</h3>
+                                <div class="food-location">Nam Bộ</div>
+                                <p>Chuối bọc nếp nướng vàng thơm, ăn cùng nước cốt dừa.</p>
+                                <a href="chi-tiet.html?mon=chuoi-nep-nuong" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 44. Bánh bò thốt nốt -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="mon-ngot">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-bo-thot-not.jpg" alt="Bánh bò thốt nốt" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh bò thốt nốt</h3>
+                                <div class="food-location">An Giang</div>
+                                <p>Bánh có màu vàng tự nhiên, vị ngọt thơm của đường thốt nốt.</p>
+                                <a href="chi-tiet.html?mon=banh-bo-thot-not" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 45. Chè thốt nốt -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="mon-ngot">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/che-thot-not.jpg" alt="Chè thốt nốt" loading="lazy">
+                            <div class="food-info">
+                                <h3>Chè thốt nốt</h3>
+                                <div class="food-location">An Giang</div>
+                                <p>Chè dùng trái thốt nốt giòn ngọt cùng nước đường và nước cốt dừa.</p>
+                                <a href="chi-tiet.html?mon=che-thot-not" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 46. Bánh da lợn -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="mon-ngot">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-da-lon.jpg" alt="Bánh da lợn" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh da lợn</h3>
+                                <div class="food-location">Nam Bộ</div>
+                                <p>Bánh hấp nhiều lớp, thường có màu xanh lá dứa và vàng đậu xanh.</p>
+                                <a href="chi-tiet.html?mon=banh-da-lon" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 47. Bánh chuối hấp -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="mon-ngot">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/banh-chuoi-hap.jpg" alt="Bánh chuối hấp" loading="lazy">
+                            <div class="food-info">
+                                <h3>Bánh chuối hấp</h3>
+                                <div class="food-location">Nam Bộ</div>
+                                <p>Bánh chuối hấp dẻo thơm, thường rưới nước cốt dừa và mè rang.</p>
+                                <a href="chi-tiet.html?mon=banh-chuoi-hap" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 48. Sương sáo nước cốt dừa -->
+                    <div class="col-md-6 col-lg-4 food-item" data-category="mon-ngot">
+                        <div class="food-card">
+                            <img src="../assets/images/mon-an/suong-sao-nuoc-cot-dua.jpg" alt="Sương sáo nước cốt dừa" loading="lazy">
+                            <div class="food-info">
+                                <h3>Sương sáo nước cốt dừa</h3>
+                                <div class="food-location">Nam Bộ</div>
+                                <p>Món tráng miệng mát với sương sáo, nước cốt dừa và đá.</p>
+                                <a href="chi-tiet.html?mon=suong-sao-nuoc-cot-dua" class="detail-btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- KHÔNG TÌM THẤY KẾT QUẢ -->
+        <div id="noResult">
+            <h4>Không tìm thấy món ăn phù hợp!</h4>
+            <p>Vui lòng thử từ khóa khác.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center text-white py-4 site-footer">
+    <div class="container">
+        <p class="mb-0">© 2026 Hương Vị Nam Bộ - Khám phá ẩm thực phương Nam</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/mon-an.js"></script>
+</body>
+</html>

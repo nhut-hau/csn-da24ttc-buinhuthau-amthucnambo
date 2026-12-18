@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết món ăn - Hương Vị Nam Bộ</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/chi-tiet.css">
+</head>
+
+<body>
+
+    <!-- THANH ĐIỀU HƯỚNG -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">Hương Vị Nam Bộ</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="mon-an.html">Món ăn</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="dia-phuong.html">Địa phương</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gioi-thieu.html">Giới thiệu</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- TIÊU ĐỀ -->
+    <section class="detail-banner">
+        <div class="container">
+            <h1>Khám phá món ăn Nam Bộ</h1>
+            <p>Tìm hiểu hương vị và nét đặc trưng của ẩm thực phương Nam</p>
+        </div>
+    </section>
+
+    <!-- NỘI DUNG CHI TIẾT -->
+    <section class="detail-section">
+        <div class="container">
+
+            <a href="mon-an.html" class="back-btn">
+                ← Quay lại danh sách món ăn
+            </a>
+
+            <div class="row g-4 mt-3">
+
+                <!-- HÌNH ẢNH -->
+                <div class="col-lg-6">
+                    <div class="detail-image">
+                        <img id="foodImage"
+                            src="../assets/images/mon-an/bun-nuoc-leo.jpg"
+                            alt="Hình ảnh món ăn">
+                    </div>
+                </div>
+
+                <!-- THÔNG TIN -->
+                <div class="col-lg-6">
+                    <div class="detail-info">
+                        <span class="food-label">ẨM THỰC NAM BỘ</span>
+
+                        <h2 id="foodName">Bún nước lèo Trà Vinh</h2>
+
+                        <p class="food-location" id="foodLocation">
+                            Địa phương: Trà Vinh
+                        </p>
+
+                        <p id="foodDescription">
+                            Bún nước lèo là món ăn đặc trưng của Trà Vinh,
+                            nổi bật với nước dùng đậm đà được nấu từ mắm
+                            và kết hợp cùng các nguyên liệu quen thuộc.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- NGUYÊN LIỆU -->
+            <div class="detail-content">
+                <h3>Nguyên liệu</h3>
+                <ul id="foodIngredients">
+                    <li>Bún tươi</li>
+                    <li>Cá lóc</li>
+                    <li>Tôm</li>
+                    <li>Mắm bò hóc</li>
+                    <li>Rau ăn kèm</li>
+                </ul>
+            </div>
+
+            <!-- CÁCH CHẾ BIẾN -->
+            <div class="detail-content">
+                <h3>Cách chế biến</h3>
+                <div id="foodInstructions">
+                    <p>1. Sơ chế cá, tôm và các nguyên liệu.</p>
+                    <p>2. Nấu nước dùng với mắm và nêm nếm gia vị.</p>
+                    <p>3. Chuẩn bị bún và các loại rau ăn kèm.</p>
+                    <p>4. Cho bún vào tô, thêm nguyên liệu và chan nước dùng.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CHÂN TRANG -->
+    <footer class="detail-footer">
+        <div class="container">
+            <p>© 2026 Hương Vị Nam Bộ - Khám phá ẩm thực phương Nam</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/food-data.js"></script>
+    <script src="../js/chi-tiet.js"></script>
+
+</body>
+</html>
