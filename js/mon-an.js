@@ -102,6 +102,11 @@ function syncPublicDishes() {
     if (!foodList) return;
 
     const dishes = getPublicDishes();
+    // Nếu chưa có dữ liệu quản trị thì giữ nguyên danh sách món ăn trong HTML
+    if (dishes.length === 0 &&
+        localStorage.getItem("adminDishes") === null) {
+        return;
+    }
 
     // Lấy các món đã có trên HTML
     const existingItems = document.querySelectorAll(".food-item");

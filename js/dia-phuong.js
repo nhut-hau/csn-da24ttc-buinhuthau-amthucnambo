@@ -18,20 +18,45 @@ const locationDescriptions = {
 function getLocations() {
     let locations = [];
 
-    // Lấy dữ liệu địa phương từ Admin
+    // Lấy địa phương mặc định từ dữ liệu món ăn
+    Object.values(foodData).forEach(dish => {
+        const name = (dish.location || "").trim();
+
+        if (
+            name &&
+            name !== "Nam Bộ" &&
+            name !== "Miền Tây" &&
+            !locations.some(location =>
+                location.toLowerCase() === name.toLowerCase()
+            )
+        ) {
+            locations.push(name);
+        }
+    });
+
+    // Bổ sung địa phương từ Admin
     try {
         const savedLocations = JSON.parse(
             localStorage.getItem("adminLocations")
         );
 
         if (Array.isArray(savedLocations)) {
-            locations = savedLocations;
+            savedLocations.forEach(name => {
+                if (
+                    name &&
+                    !locations.some(location =>
+                        location.toLowerCase() === name.toLowerCase()
+                    )
+                ) {
+                    locations.push(name);
+                }
+            });
         }
     } catch (error) {
         console.error("Lỗi đọc địa phương:", error);
     }
 
-    // Bổ sung địa phương từ danh sách món ăn nếu còn thiếu
+    // Bổ sung địa phương từ món ăn được quản trị
     try {
         const savedDishes = JSON.parse(
             localStorage.getItem("adminDishes")
