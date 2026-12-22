@@ -1,7 +1,3 @@
-// ========================================
-// QUẢN LÝ DANH MỤC MÓN ĂN
-// ========================================
-
 const categoryForm = document.getElementById("categoryForm");
 const categoryName = document.getElementById("categoryName");
 const categoryTableBody = document.getElementById("categoryTableBody");

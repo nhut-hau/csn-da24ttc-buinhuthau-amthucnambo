@@ -1,7 +1,5 @@
 const foodData = {
 
-    // ========== MÓN CHÍNH VÀ MÓN NƯỚC ==========
-
     "goi-buoi-tan-trieu": {
         name: "Gỏi bưởi Tân Triều",
         location: "Đồng Nai",
@@ -364,7 +362,6 @@ const foodData = {
         ]
     },
 
-    // ========== BÁNH VÀ MÓN ĂN VẶT ==========
 
     "banh-xeo": {
         name: "Bánh xèo miền Tây",
@@ -608,7 +605,6 @@ const foodData = {
         ]
     },
 
-    // ========== MÓN NGỌT NAM BỘ ==========
 
     "che-ba-ba": {
         name: "Chè bà ba",

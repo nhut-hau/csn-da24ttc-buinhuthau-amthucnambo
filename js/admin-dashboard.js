@@ -1,8 +1,3 @@
-
-// ========================================
-// THỐNG KÊ TRANG TỔNG QUAN ADMIN
-// ========================================
-
 // Lấy dữ liệu món ăn
 function getDashboardDishes() {
     try {

@@ -1,8 +1,3 @@
-
-// ========================================
-// THÊM VÀ SỬA MÓN ĂN
-// ========================================
-
 const dishForm = document.getElementById("dishForm");
 
 if (dishForm) {

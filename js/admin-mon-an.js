@@ -1,8 +1,3 @@
-
-// ========================================
-// QUẢN LÝ MÓN ĂN ADMIN
-// ========================================
-
 const dishTableBody = document.getElementById("dishTableBody");
 const searchDish = document.getElementById("searchDish");
 

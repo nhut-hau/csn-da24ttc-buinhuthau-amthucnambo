@@ -1,14 +1,8 @@
-
-/* ==============================
-   TRANG CHI TIẾT MÓN ĂN
-================================ */
-
 body {
     background: #F7F1E4;
     color: #244D37;
 }
 
-/* BANNER */
 .detail-banner {
     background: linear-gradient(90deg, #244D37, #386348);
     color: white;
@@ -30,7 +24,6 @@ body {
     padding: 45px 0 70px;
 }
 
-/* NÚT QUAY LẠI */
 .back-btn {
     display: inline-block;
     color: #244D37;
@@ -43,7 +36,6 @@ body {
     color: #9B633B;
 }
 
-/* HÌNH ẢNH */
 .detail-image {
     background: white;
     border-radius: 14px;

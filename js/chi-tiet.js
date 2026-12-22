@@ -1,7 +1,3 @@
-// ========================================
-// LẤY MÃ MÓN ĂN TỪ ĐƯỜNG DẪN
-// ========================================
-
 const params = new URLSearchParams(window.location.search);
 const foodId = params.get("mon");
 

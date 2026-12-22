@@ -1,8 +1,3 @@
-
- // ========================================
- // HIỂN THỊ ĐỊA PHƯƠNG Ở TRANG NGƯỜI DÙNG
- // ========================================
-
 const locationList = document.getElementById("locationList");
 
 // Mô tả các địa phương đã có

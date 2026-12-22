@@ -1,8 +1,3 @@
-
-// ===================================
-// ĐĂNG NHẬP QUẢN TRỊ ADMIN
-// ===================================
-
 const loginForm = document.getElementById("loginForm");
 
 if (loginForm) {
@@ -32,9 +27,6 @@ if (loginForm) {
         }
     });
 }
-// ===================================
-// KIỂM TRA ĐĂNG NHẬP ADMIN
-// ===================================
 
 const currentPage = window.location.pathname;
 
@@ -50,9 +42,6 @@ if (
     }
 }
 
-// ===================================
-// ĐĂNG XUẤT
-// ===================================
 
 const logoutBtn = document.getElementById("logoutBtn");
 

@@ -1,14 +1,8 @@
-/* ==============================
-   GIAO DIỆN TRANG MÓN ĂN
-================================ */
-
-/* Nền trang */
 body {
     background: #F7F1E4;
     color: #244D37;
 }
 
-/* BANNER */
 .food-banner {
     background: linear-gradient(90deg, #244D37, #386348);
     color: white;
@@ -26,7 +20,7 @@ body {
     padding: 50px 0;
 }
 
-/* NÚT LỌC DANH MỤC */
+/*loc*/
 .filter-btn {
     border: 1px solid #244D37;
     background: white;
@@ -43,7 +37,6 @@ body {
     color: white;
 }
 
-/* THẺ MÓN ĂN */
 .food-card {
     background: white;
     border-radius: 12px;
@@ -58,14 +51,12 @@ body {
     box-shadow: 0 7px 18px rgba(0, 0, 0, 0.15);
 }
 
-/* HÌNH ẢNH MÓN ĂN */
 .food-card img {
     width: 100%;
     height: 220px;
     object-fit: cover;
 }
 
-/* THÔNG TIN MÓN ĂN */
 .food-info {
     padding: 18px;
 }
@@ -81,14 +72,13 @@ body {
     min-height: 48px;
 }
 
-/* ĐỊA PHƯƠNG */
 .food-location {
     color: #9B633B;
     font-size: 14px;
     margin-bottom: 12px;
 }
 
-/* NÚT XEM CHI TIẾT */
+/* nút xem ctiet */
 .detail-btn {
     display: inline-block;
     background: #244D37;
@@ -104,7 +94,6 @@ body {
     color: white;
 }
 
-/* Ô TÌM KIẾM */
 #searchInput {
     max-width: 500px;
     margin: 25px auto;
@@ -112,7 +101,6 @@ body {
     border-radius: 25px;
 }
 
-/* KHÔNG CÓ KẾT QUẢ */
 #noResult {
     display: none;
     text-align: center;
@@ -120,7 +108,7 @@ body {
     color: #9B633B;
 }
 
-/* TIÊU ĐỀ DANH MỤC */
+/*tieudedanhmuc*/
 .section-heading {
     margin: 40px 0 25px;
     font-weight: bold;
@@ -133,7 +121,6 @@ body {
         font-size: 30px;
     }
 }
-/* MÀU NỀN NAVBAR VÀ FOOTER */
 .site-navbar,
 .site-footer {
     background-color: #244D37;

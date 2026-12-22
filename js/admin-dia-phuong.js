@@ -1,7 +1,3 @@
-// ========================================
-// QUẢN LÝ ĐỊA PHƯƠNG
-// ========================================
-
 const locationForm = document.getElementById("locationForm");
 const locationName = document.getElementById("locationName");
 const locationTableBody = document.getElementById("locationTableBody");
