@@ -1,9 +1,6 @@
 const params = new URLSearchParams(window.location.search);
 const foodId = params.get("mon");
 
-// ========================================
-// LẤY DỮ LIỆU MÓN ĂN
-// ========================================
 
 function getFoodDetail(id) {
 
@@ -56,9 +53,6 @@ function getFoodDetail(id) {
 // Lấy món ăn cần hiển thị
 const food = getFoodDetail(foodId);
 
-// ========================================
-// HIỂN THỊ THÔNG TIN MÓN ĂN
-// ========================================
 
 const foodName = document.getElementById("foodName");
 const foodLocation = document.getElementById("foodLocation");
@@ -153,9 +147,6 @@ if (foodName) {
 
     } else {
 
-        // ========================================
-        // TRƯỜNG HỢP KHÔNG TÌM THẤY MÓN ĂN
-        // ========================================
 
         document.title =
             "Không tìm thấy món ăn - Hương Vị Nam Bộ";

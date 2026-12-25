@@ -9,9 +9,6 @@ let selectedCategory = "all";
 const params = new URLSearchParams(window.location.search);
 const selectedLocation = params.get("diaPhuong");
 
-// ========================================
-// HIỂN THỊ DANH MỤC TỪ ADMIN
-// ========================================
 
 function loadPublicCategories() {
     const categoryFilters = document.getElementById("categoryFilters");
@@ -186,9 +183,6 @@ function syncPublicDishes() {
     });
 }
 
-// ========================================
-// TÌM KIẾM VÀ LỌC MÓN ĂN
-// ========================================
 
 function filterFoods() {
     const keyword = searchInput.value.toLowerCase().trim();
@@ -250,9 +244,6 @@ filterButtons.forEach(button => {
     });
 });
 
-// ========================================
-// KHỞI CHẠY
-// ========================================
 
 loadPublicCategories();
 syncPublicDishes();

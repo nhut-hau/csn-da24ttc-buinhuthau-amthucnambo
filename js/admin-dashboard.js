@@ -41,5 +41,4 @@ function updateDashboardStats() {
         categories.length;
 }
 
-// Khởi chạy
 updateDashboardStats();

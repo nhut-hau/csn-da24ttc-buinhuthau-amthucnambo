@@ -1,9 +1,6 @@
 const dishTableBody = document.getElementById("dishTableBody");
 const searchDish = document.getElementById("searchDish");
 
-// ========================================
-// PHÂN LOẠI 48 MÓN ĂN BAN ĐẦU
-// ========================================
 
 const dishCategories = {};
 
@@ -73,17 +70,11 @@ const dishCategories = {};
     dishCategories[id] = "mon-ngot";
 });
 
-// ========================================
-// LƯU DỮ LIỆU
-// ========================================
 
 function saveAdminDishes(dishes) {
     localStorage.setItem("adminDishes", JSON.stringify(dishes));
 }
 
-// ========================================
-// CHUẨN HÓA DANH MỤC MÓN ĂN
-// ========================================
 
 function normalizeDishes(dishes) {
     let changed = false;
@@ -110,9 +101,6 @@ function normalizeDishes(dishes) {
     return dishes;
 }
 
-// ========================================
-// LẤY DỮ LIỆU MÓN ĂN
-// ========================================
 
 function getAdminDishes() {
     const savedDishes = localStorage.getItem("adminDishes");
@@ -156,9 +144,6 @@ function getAdminDishes() {
     return dishes;
 }
 
-// ========================================
-// HIỂN THỊ DANH SÁCH MÓN ĂN
-// ========================================
 
 function displayAdminDishes(keyword = "") {
     if (!dishTableBody) return;
@@ -216,9 +201,6 @@ function displayAdminDishes(keyword = "") {
     `).join("");
 }
 
-// ========================================
-// TÌM KIẾM
-// ========================================
 
 if (searchDish) {
     searchDish.addEventListener("input", function () {
@@ -226,9 +208,6 @@ if (searchDish) {
     });
 }
 
-// ========================================
-// XÓA MÓN ĂN
-// ========================================
 
 function deleteAdminDish(id) {
     if (!confirm("Bạn có chắc chắn muốn xóa món ăn này?")) {
@@ -248,17 +227,10 @@ function deleteAdminDish(id) {
     alert("Đã xóa món ăn!");
 }
 
-// ========================================
-// CHỈNH SỬA MÓN ĂN
-// ========================================
-
 function editAdminDish(id) {
     window.location.href =
         "them-mon.html?id=" + encodeURIComponent(id);
 }
 
-// ========================================
-// KHỞI CHẠY
-// ========================================
 
 displayAdminDishes();

@@ -1,6 +1,5 @@
 const locationList = document.getElementById("locationList");
 
-// Mô tả các địa phương đã có
 const locationDescriptions = {
     "Trà Vinh": "Nổi bật với những món ăn mang nét giao thoa văn hóa Kinh, Khmer và Hoa.",
     "Bến Tre": "Được biết đến với các đặc sản từ dừa, mang hương vị đặc trưng của miền sông nước.",
@@ -159,5 +158,4 @@ function escapeHTML(value) {
     })[char]);
 }
 
-// Khởi chạy
 displayLocations();
