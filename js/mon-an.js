@@ -24,6 +24,23 @@ function loadPublicCategories() {
     } catch {
         categories = [];
     }
+    // Nếu chưa có danh mục thì sử dụng danh mục mặc định
+    if (!Array.isArray(categories) || categories.length === 0) {
+        categories = [
+            {
+                id: "mon-chinh",
+                ten: "Món chính"
+            },
+            {
+                id: "banh",
+                ten: "Bánh và món ăn vặt"
+            },
+            {
+                id: "mon-ngot",
+                ten: "Món ngọt"
+            }
+        ];
+    }
 
     categoryFilters.innerHTML = `
         <button class="filter-btn active" data-category="all">
