@@ -476,3 +476,19 @@
     margin-top: 12px;
     color: #244D37;
 }
+.back-to-user {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    font-size: 13px;
+    color: #F7F1E4;
+    text-decoration: none;
+    border: 1px solid rgba(247, 241, 228, 0.5);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.back-to-user:hover {
+    background-color: #F7F1E4;
+    color: #244D37;
+}
